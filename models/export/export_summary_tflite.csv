@@ -1,0 +1,9 @@
+model,tflite_path,tflite_size_mb
+mobilenet_undersampling,../models/export/mobilenet_undersampling.tflite,3.48
+mobilenet_oversampling,../models/export/mobilenet_oversampling.tflite,3.48
+mobilenet_augmented,../models/export/mobilenet_augmented.tflite,3.48
+mobilenet_baseline,../models/export/mobilenet_baseline.tflite,3.48
+resnet50_undersampling,../models/export/resnet50_undersampling.tflite,23.31
+resnet50_oversampling,../models/export/resnet50_oversampling.tflite,23.31
+resnet50_augmented,../models/export/resnet50_augmented.tflite,23.31
+resnet50_baseline,../models/export/resnet50_baseline.tflite,23.31
